@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sh4p1r0 · Leonardo Shapiama</title>
+  <meta name="description" content="Proyectos y stack de Leonardo Shapiama, estudiante de Ingeniería de Sistemas e Informática en la UTP, Piura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="inicio">
+  <div class="pond" aria-hidden="true">
+    <video muted loop playsinline></video>
+    <canvas></canvas>
+  </div>
+  <header class="glass">
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 22 16" aria-hidden="true" shape-rendering="crispEdges" fill="#88c973" stroke="none">
+        <path d="M1 12V7h2V3h2V1h4v2h4V1h4v2h2v4h2v5h-2v2h-3v1H6v-1H3v-2z"/>
+        <path fill="#dbefac" d="M4 10h14v3H4z"/>
+        <path fill="#142829" d="M5 4h2v3H5zm10 0h2v3h-2zm-7 6h6v1H8z"/>
+        <path fill="#f2a2b8" d="M3 8h4v1H3zm12 0h4v1h-4z"/>
+      </svg>sh4p1r0.dev
+    </a>
+    <nav><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#musica">Música</a></nav>
+  </header>
+  <main>
+    <section class="glass profile" aria-labelledby="handle">
+      <div class="intro">
+        <img class="avatar" src="assets/avatar.gif" alt="">
+        <div>
+          <h1 id="handle">Sh4p1r0<span class="dot"></span></h1>
+          <p class="name">Leonardo Shapiama</p>
+          <p id="subtitle">Estudiante de Ingeniería de Sistemas | Piura, Perú</p>
+          <p class="degree"><i data-icon="cap"></i>Ingeniería de Sistemas e Informática · UTP · 7mo ciclo</p>
+        </div>
+      </div>
+      <div class="widgets">
+        <section class="panel discord">
+          <span class="discord-icon"><i data-icon="discord"></i></span>
+          <div><h2>Discord</h2><p id="mood">mood: chill coding</p></div>
+        </section>
+        <section class="panel links">
+          <h2>Accesos rápidos</h2>
+          <div>
+            <a href="https://github.com/Sh4p1r0"><i data-icon="github"></i>GitHub</a>
+            <!-- <a id="cv"><i data-icon="file"></i>Ver CV</a> -->
+            <a id="instagram"><i data-icon="instagram"></i>Instagram</a>
+            <a id="contact"><i data-icon="mail"></i>Contacto</a>
+          </div>
+        </section>
+      </div>
+      <section class="panel player" id="musica" aria-label="Reproductor lo-fi">
+        <audio preload="metadata"></audio>
+        <img id="cover" alt="">
+        <div class="song" aria-live="polite"><strong id="title"></strong><p id="artist"></p></div>
+        <div class="controls">
+          <button id="prev" aria-label="Anterior"><i data-icon="prev"></i></button>
+          <button id="play" aria-label="Reproducir"><i data-icon="play"></i></button>
+          <button id="next" aria-label="Siguiente"><i data-icon="next"></i></button>
+        </div>
+        <label class="volume"><i data-icon="sound"></i><input id="volume" type="range" aria-label="Volumen" max="1" step=".01" value=".55"></label>
+        <em id="lyric"></em>
+        <div class="timeline">
+          <input type="range" id="seek" aria-label="Posición de la pista" value="0" step=".1">
+          <span id="time"></span>
+        </div>
+      </section>
+    </section>
+    <section id="proyectos">
+      <h2><i data-icon="folder"></i>Proyectos</h2>
+      <div class="cards">
+        <article class="glass">
+          <img src="assets/unitalent-preview.png" alt="">
+          <h3>UniTalent</h3>
+          <p>Bolsa de trabajo universitaria (UTP)</p>
+          <small>Java 21 · PostgreSQL · MongoDB</small>
+          <a href="https://github.com/Sh4p1r0/Unitalent"><i data-icon="github"></i>Ver repo</a>
+        </article>
+        <article class="glass">
+          <img src="assets/academictrack-preview.png" alt="">
+          <h3>AcademicTrack</h3>
+          <p>Gestión académica y seguimiento</p>
+          <a id="demo">Ver demo<i data-icon="external"></i></a>
+        </article>
+        <article class="glass">
+          <img src="assets/capybara-preview.png" alt="">
+          <h3>Capybara Strategy</h3>
+          <p>Simulación y estrategia</p>
+          <span class="soon"><i data-icon="clock"></i>Próximamente</span>
+        </article>
+      </div>
+    </section>
+    <section id="stack">
+      <h2><i data-icon="layers"></i>Stack</h2>
+      <ul>
+        <li>Java</li><li>Spring Boot</li><li>JavaScript / TypeScript</li><li>Angular</li>
+        <li>React</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Git</li>  
+      </ul>
+    </section>
+  </main>
+  <footer>sh4p1r0.dev · Piura, Perú · 2026</footer>
+</body>
+</html>
